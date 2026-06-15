@@ -1,0 +1,21 @@
+{
+  "name": "placa-base-lrfd",
+  "version": "4.0.0",
+  "description": "Diseño de placa base de acero — LRFD · SI · BCDS 3ª Ed.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^0.383.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.2"
+  }
+}
